@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>فورم زيارة الصيدلية</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+  <div class="header">
+
+    <h1>💊 فورم زيارة الصيدلية</h1>
+
+    <p>تسجيل زيارات المندوبين الميدانيين</p>
+
+  </div>
+
+  <div class="container">
+
+    <div class="card">
+
+      <div class="section-title">
+        بيانات الصيدلية
+      </div>
+
+      <div class="field">
+
+        <label>
+          <span class="req">*</span>
+          اسم الصيدلية
+        </label>
+
+        <input type="text" id="pharmacy">
+
+      </div>
+
+      <div class="two-cols">
+
+        <div class="field">
+
+          <label>
+            <span class="req">*</span>
+            المنطقة
+          </label>
+
+          <select id="region">
+
+            <option value="">اختر...</option>
+
+            <option>الرياض</option>
+            <option>جدة</option>
+            <option>الدمام</option>
+            <option>الخبر</option>
+            <option>المدينة</option>
+            <option>القصيم</option>
+            <option>الطائف</option>
+            <option>أخرى</option>
+
+          </select>
+
+        </div>
+
+        <div class="field">
+
+          <label>
+            <span class="req">*</span>
+            الحي
+          </label>
+
+          <input type="text" id="district">
+
+        </div>
+
+      </div>
+
+      <div class="section-title">
+        بيانات المسؤول
+      </div>
+
+      <div class="field">
+
+        <label>
+          <span class="req">*</span>
+          اسم المسؤول
+        </label>
+
+        <input type="text" id="contact">
+
+      </div>
+
+      <div class="field">
+
+        <label>رقم الجوال</label>
+
+        <input type="tel" id="phone">
+
+      </div>
+
+      <div class="section-title">
+        تفاصيل الزيارة
+      </div>
+
+      <div class="field">
+
+        <label>البراندات الموجودة</label>
+
+        <input type="text" id="brands" >
+
+      </div>
+
+      <div class="field">
+
+        <label>
+          <span class="req">*</span>
+          درجة الاهتمام
+        </label>
+
+        <div class="stars">
+
+          <button type="button" class="star" onclick="setInterest(1)">😐</button>
+          <button type="button" class="star" onclick="setInterest(2)">🙂</button>
+          <button type="button" class="star" onclick="setInterest(3)">😊</button>
+          <button type="button" class="star" onclick="setInterest(4)">🤩</button>
+          <button type="button" class="star" onclick="setInterest(5)">🔥</button>
+
+        </div>
+
+      </div>
+
+      <div class="field">
+
+        <label>
+          <span class="req">*</span>
+          موعد الزيارة
+        </label>
+
+        <input type="date" id="visit-date">
+
+      </div>
+
+      <div class="field">
+
+        <label>ملاحظات</label>
+
+        <textarea id="notes"></textarea>
+
+      </div>
+
+      <button class="btn-submit" id="submit-btn" onclick="submitForm()">
+
+        ✅ حفظ الزيارة
+
+      </button>
+
+    </div>
+
+  </div>
+
+  <footer class="footer">
+
+    <p>
+      Developed by <strong>nader_dev</strong>
+    </p>
+
+    <a href="https://www.linkedin.com/in/nader-elsayed-5658b3156/" target="_blank">
+      LinkedIn Profile
+    </a>
+
+  </footer>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
